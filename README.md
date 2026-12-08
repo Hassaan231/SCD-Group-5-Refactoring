@@ -44,3 +44,14 @@ pytest -v
 - Replaced type-code conditionals with `Parrot` subclasses (polymorphism)
 - Pushed type-specific fields down into the subclasses that use them
 - Added characterization tests, baseline analysis and UML design model
+
+## Changelog
+
+### v1.0.0
+
+- Extracted magic numbers into constants: `BASE_SPEED`, `LOAD_FACTOR`, and `MAX_SPEED`.
+- Renamed variables and simplified expressions for better readability.
+- Added the `create_parrot()` factory.
+- Replaced type-code logic with polymorphism using `EuropeanParrot`, `AfricanParrot`, and `NorwegianBlueParrot`.
+- Moved type-specific fields into their respective subclasses.
+- Changed unknown parrot type handling: it now raises `ValueError` instead of returning `None`.
